@@ -1,0 +1,4 @@
+(version 1)
+(rule "VSSOP-8 TPS62160 pad-to-pad"
+  (condition "A.Type == 'Pad' && B.Type == 'Pad' && ((A.memberOfFootprint('U9') && B.memberOfFootprint('U9')) || (A.memberOfFootprint('U10') && B.memberOfFootprint('U10')))")
+  (constraint clearance (min 0.15mm)))

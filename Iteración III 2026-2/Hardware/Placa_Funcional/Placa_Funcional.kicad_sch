@@ -1,0 +1,114 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "a11d19fb-adaf-4f3b-a4a7-7109d6eb9817")
+	(paper "A4")
+	(lib_symbols)
+	(sheet
+		(at 116.84 33.02)
+		(size 68.58 33.02)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "037e7566-7b48-4418-9eeb-90142a44aaa5")
+		(property "Sheetname" "MCU"
+			(at 116.84 32.3084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ESP_Connection.kicad_sch"
+			(at 116.84 66.6246 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Placa_Funcional"
+				(path "/a11d19fb-adaf-4f3b-a4a7-7109d6eb9817"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 33.02 33.02)
+		(size 71.12 34.29)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0)
+		)
+		(uuid "f90c9c8c-4e28-4587-8bba-54b39e3b93e3")
+		(property "Sheetname" "RTC_Sensores"
+			(at 33.02 32.3084 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Chargue_Conection.kicad_sch"
+			(at 33.02 67.8946 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Placa_Funcional"
+				(path "/a11d19fb-adaf-4f3b-a4a7-7109d6eb9817"
+					(page "3")
+				)
+			)
+		)
+	)
+  (sheet (at 116.84 81.28) (size 40.64 25.4) (fields_autoplaced yes)
+    (stroke (width 0.0006) (type default))
+    (fill (color 0 0 0 0.0000))
+    (uuid "2cdc5547-7fd7-4672-b89f-221fd91dc668")
+    (property "Sheetname" "MicroSD" (at 116.84 80.01 0)
+      (effects (font (size 1.27 1.27)) (justify left bottom))
+    )
+    (property "Sheetfile" "SD_Card.kicad_sch" (at 116.84 107.95 0)
+      (effects (font (size 1.27 1.27)) (justify left top))
+    )
+    (instances
+      (project "Placa_Funcional"
+        (path "/a11d19fb-adaf-4f3b-a4a7-7109d6eb9817" (page "4"))
+      )
+    )
+  )
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)
